@@ -1,5 +1,2 @@
-{
-  "name": "falcon-ae",
-  "main": "worker.js",
-  "compatibility_date": "2025-12-01"
-}
+// wrangler.json
+"name": "falcon-ae2",
