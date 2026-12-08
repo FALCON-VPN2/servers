@@ -1,0 +1,6 @@
+name = "falcon-ae3"
+main = "worker.js"
+compatibility_date = "2026-12-08"
+
+[observability]
+enabled = true
